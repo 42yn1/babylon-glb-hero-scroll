@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Babylon Hero</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
+    <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Lorem Ipsum</div>
+        <ul class="menu" id="menu">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#main">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <section id="hero">
+      <canvas id="renderCanvas"></canvas>
+    </section>
+
+    <section id="main">
+      <div class="content">
+        <h2>Main Section</h2>
+        <p>This is the main content section of your webpage.</p>
+      </div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+    <script>
+      const menu = document.getElementById("menu");
+const menuToggle = document.getElementById("menuToggle");
+
+menuToggle.addEventListener("click", () => {
+  menu.classList.toggle("active");
+  menuToggle.classList.toggle("active");
+});
+
+    </script>
+  </body>
+</html>
